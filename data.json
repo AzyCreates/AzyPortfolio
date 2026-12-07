@@ -14,8 +14,9 @@
             "facebook": "https://www.facebook.com/profile.php?id=61578452950822",
             "whatsapp": "https://wa.me/639515983233",
             "email": "azycreates@gmail.com",
-            "resumeImg": "Pictures/resume.png",
-            "resumePdf": "Dhasy Villanueva.pdf"
+            "resumeImg": "Pictures/optimized/resume.webp",
+            "resumePdf": "Dhasy Villanueva.pdf",
+            "linkedin": "https://www.linkedin.com/in/dhasydony-villanueva-916739326"
         }
     },
     "categories": [
@@ -24,46 +25,61 @@
             "name": "Vlogs / Long Form",
             "videos": [
                 {
+                    "title": "Volleyball",
+                    "subtitle": "Sports Vlog • Event Coverage",
+                    "youtubeId": "BVaPGKPqnHE",
+                    "format": "landscape",
+                    "role": "Videographer • Video Editor"
+                },
+                {
                     "title": "Team Building in Mexico",
-                    "subtitle": "Travel • Landscape",
+                    "subtitle": "Travel Vlog • Landscape & Pacing",
                     "youtubeId": "dq9nsDT1PQA",
-                    "format": "landscape"
+                    "format": "landscape",
+                    "role": "Video Editor"
                 },
                 {
                     "title": "Morning Off",
-                    "subtitle": "Travel • Experience",
+                    "subtitle": "Travel Vlog • Lifestyle Storytelling",
                     "youtubeId": "SW8F1rAJ3eQ",
-                    "format": "landscape"
+                    "format": "landscape",
+                    "role": "Video Editor"
                 },
                 {
                     "title": "Mazatlan",
-                    "subtitle": "Travel",
+                    "subtitle": "Travel Vlog • Destination Cut",
                     "youtubeId": "fhZUHtpObgk",
-                    "format": "landscape"
+                    "format": "landscape",
+                    "role": "Video Editor"
                 },
                 {
                     "title": "Unang Sampa",
-                    "subtitle": "Life",
+                    "subtitle": "Lifestyle Vlog • Narrative Edit",
                     "youtubeId": "fYqazvr1z6k",
-                    "format": "landscape"
+                    "format": "landscape",
+                    "role": "Video Editor"
                 },
                 {
                     "title": "Nature Vlog",
-                    "subtitle": "Nature • Scenery",
+                    "subtitle": "Nature Documentary • Scenery",
                     "youtubeId": "7nSmvJHJVv4",
-                    "format": "landscape"
+                    "format": "landscape",
+                    "role": "Filmmaker • Editor",
+                    "badge": "1st Placer — Bataan"
                 },
                 {
                     "title": "Sign-off",
-                    "subtitle": "Travel • Experience",
+                    "subtitle": "Travel Experience • Story Arc",
                     "youtubeId": "64DKWBF_cb4",
-                    "format": "landscape"
+                    "format": "landscape",
+                    "role": "Video Editor"
                 },
                 {
                     "title": "Interview",
-                    "subtitle": "Podcast",
+                    "subtitle": "Podcast & Interview • Multi-Cam Cut",
                     "youtubeId": "91Iz7WHQ-BA",
-                    "format": "landscape"
+                    "format": "landscape",
+                    "role": "Video Editor"
                 }
             ]
         },
@@ -72,40 +88,54 @@
             "name": "Films / Documentary",
             "videos": [
                 {
+                    "title": "Global Migration",
+                    "subtitle": "Documentary • Visual Storytelling",
+                    "youtubeId": "zQ76rB5jMwc",
+                    "format": "landscape",
+                    "role": "Director • Videographer • Video Editor • Colorist"
+                },
+                {
                     "title": "Wikang Filipino",
-                    "subtitle": "Cinematic • Storytelling",
+                    "subtitle": "Cinematic Short • Cultural Storytelling",
                     "youtubeId": "E8ih2f9wKyw",
-                    "format": "landscape"
+                    "format": "landscape",
+                    "role": "Editor • Colorist"
                 },
                 {
                     "title": "Pahinga | MV",
-                    "subtitle": "Cinematic • Storytelling • Love",
+                    "subtitle": "Music Video • Narrative & Color",
                     "youtubeId": "02Q1UoHWoco",
-                    "format": "landscape"
+                    "format": "landscape",
+                    "role": "Director • Writer • Editor",
+                    "badge": "Featured MV"
                 },
                 {
                     "title": "Dalubhasa",
-                    "subtitle": "Cinematic • Storytelling",
+                    "subtitle": "Cinematic Short Film • Drama",
                     "youtubeId": "4SBTh32Iyj4",
-                    "format": "landscape"
+                    "format": "landscape",
+                    "role": "Director • Editor"
                 },
                 {
                     "title": "Trailer",
-                    "subtitle": "Storytelling • Power",
+                    "subtitle": "Cinematic Trailer • Sound Design",
                     "youtubeId": "7RI0u3DEIfI",
-                    "format": "landscape"
+                    "format": "landscape",
+                    "role": "Editor • Sound Design"
                 },
                 {
                     "title": "Text Teaser",
-                    "subtitle": "Text",
+                    "subtitle": "Kinetic Typography • Motion Graphics",
                     "youtubeId": "R3da8e00OWk",
-                    "format": "landscape"
+                    "format": "landscape",
+                    "role": "Motion Designer • Editor"
                 },
                 {
                     "title": "Graduation Teaser",
-                    "subtitle": "Text",
+                    "subtitle": "Graduation Event Teaser • Typography",
                     "youtubeId": "CigBbm_lIeQ",
-                    "format": "landscape"
+                    "format": "landscape",
+                    "role": "Motion Designer • Editor"
                 }
             ]
         },
@@ -115,21 +145,25 @@
             "videos": [
                 {
                     "title": "Informational",
-                    "subtitle": "Vertical • Health",
+                    "subtitle": "Vertical Reel • Health & Wellness",
                     "youtubeId": "UGwTBECD4tM",
-                    "format": "vertical"
+                    "format": "vertical",
+                    "role": "Short-Form Editor"
                 },
                 {
                     "title": "IDRN - LNHS",
-                    "subtitle": "Highlights",
+                    "subtitle": "Event Highlights • Fast-Paced Recap",
                     "youtubeId": "u-IORsB1Ox4",
-                    "format": "landscape"
+                    "format": "landscape",
+                    "role": "Videographer • Editor"
                 },
                 {
                     "title": "Siyensikula",
-                    "subtitle": "Visual Effects • Science",
+                    "subtitle": "Visual Effects • Science Competition",
                     "youtubeId": "XjlKXibZspg",
-                    "format": "landscape"
+                    "format": "landscape",
+                    "role": "VFX • Video Editor",
+                    "badge": "2nd Placer"
                 }
             ]
         },
@@ -140,361 +174,548 @@
                 {
                     "title": "Worship Stage",
                     "subtitle": "Event Setup",
-                    "imageUrl": "Pictures/images/Events/Colored (1 of 1).jpg",
+                    "imageUrl": "Pictures/optimized/full/01-events-colored-1-of-1.webp",
                     "format": "photo-card",
-                    "tag": "events"
+                    "tag": "events",
+                    "thumbUrl": "Pictures/optimized/thumbs/01-events-colored-1-of-1.webp",
+                    "width": 680,
+                    "height": 368
                 },
                 {
                     "title": "Team Group Photo",
                     "subtitle": "Memories",
-                    "imageUrl": "Pictures/images/Events/Colored (6 of 56).jpg",
+                    "imageUrl": "Pictures/optimized/full/02-events-colored-6-of-56.webp",
                     "format": "photo-card",
-                    "tag": "events"
+                    "tag": "events",
+                    "thumbUrl": "Pictures/optimized/thumbs/02-events-colored-6-of-56.webp",
+                    "width": 680,
+                    "height": 383
                 },
                 {
                     "title": "Youth Night",
                     "subtitle": "Event Coverage",
-                    "imageUrl": "Pictures/images/Events/Colored (10 of 56).jpg",
+                    "imageUrl": "Pictures/optimized/full/03-events-colored-10-of-56.webp",
                     "format": "photo-card",
-                    "tag": "events"
+                    "tag": "events",
+                    "thumbUrl": "Pictures/optimized/thumbs/03-events-colored-10-of-56.webp",
+                    "width": 680,
+                    "height": 510
                 },
                 {
                     "title": "IDRN Training",
                     "subtitle": "Action",
-                    "imageUrl": "Pictures/images/Events/Colored (17 of 75).jpg",
+                    "imageUrl": "Pictures/optimized/full/04-events-colored-17-of-75.webp",
                     "format": "photo-card",
-                    "tag": "events"
+                    "tag": "events",
+                    "thumbUrl": "Pictures/optimized/thumbs/04-events-colored-17-of-75.webp",
+                    "width": 680,
+                    "height": 383
                 },
                 {
                     "title": "Prayer",
                     "subtitle": "Students",
-                    "imageUrl": "Pictures/images/Events/Colored (25 of 75).jpg",
+                    "imageUrl": "Pictures/optimized/full/05-events-colored-25-of-75.webp",
                     "format": "photo-card",
-                    "tag": "events"
+                    "tag": "events",
+                    "thumbUrl": "Pictures/optimized/thumbs/05-events-colored-25-of-75.webp",
+                    "width": 680,
+                    "height": 383
                 },
                 {
-                    "title": "Parade",
+                    "title": "Street Parade",
                     "subtitle": "Jesus Reigns",
-                    "imageUrl": "Pictures/images/Events/Colored (27 of 71).jpg",
+                    "imageUrl": "Pictures/optimized/full/06-events-colored-27-of-71.webp",
                     "format": "photo-card",
-                    "tag": "events"
+                    "tag": "events",
+                    "thumbUrl": "Pictures/optimized/thumbs/06-events-colored-27-of-71.webp",
+                    "width": 680,
+                    "height": 383
                 },
                 {
-                    "title": "Parade",
+                    "title": "Festival Procession",
                     "subtitle": "Jesus Reigns",
-                    "imageUrl": "Pictures/images/Events/Colored (31 of 71).jpg",
+                    "imageUrl": "Pictures/optimized/full/07-events-colored-31-of-71.webp",
                     "format": "photo-card",
-                    "tag": "events"
+                    "tag": "events",
+                    "thumbUrl": "Pictures/optimized/thumbs/07-events-colored-31-of-71.webp",
+                    "width": 680,
+                    "height": 510
                 },
                 {
                     "title": "Medical Training",
                     "subtitle": "IDRN Activity",
-                    "imageUrl": "Pictures/images/Events/Colored (40 of 75).jpg",
+                    "imageUrl": "Pictures/optimized/full/08-events-colored-40-of-75.webp",
                     "format": "photo-card",
-                    "tag": "events"
+                    "tag": "events",
+                    "thumbUrl": "Pictures/optimized/thumbs/08-events-colored-40-of-75.webp",
+                    "width": 680,
+                    "height": 383
                 },
                 {
-                    "title": "Parade",
+                    "title": "Banner March",
                     "subtitle": "Jesus Reigns",
-                    "imageUrl": "Pictures/images/Events/Colored (46 of 71).jpg",
+                    "imageUrl": "Pictures/optimized/full/09-events-colored-46-of-71.webp",
                     "format": "photo-card",
-                    "tag": "events"
+                    "tag": "events",
+                    "thumbUrl": "Pictures/optimized/thumbs/09-events-colored-46-of-71.webp",
+                    "width": 680,
+                    "height": 383
                 },
                 {
                     "title": "Demonstration",
                     "subtitle": "First Aid",
-                    "imageUrl": "Pictures/images/Events/Colored (47 of 75).jpg",
+                    "imageUrl": "Pictures/optimized/full/10-events-colored-47-of-75.webp",
                     "format": "photo-card",
-                    "tag": "events"
+                    "tag": "events",
+                    "thumbUrl": "Pictures/optimized/thumbs/10-events-colored-47-of-75.webp",
+                    "width": 680,
+                    "height": 383
                 },
                 {
                     "title": "Raising Flags",
                     "subtitle": "Jesus Reigns",
-                    "imageUrl": "Pictures/images/Events/Colored (53 of 71).jpg",
+                    "imageUrl": "Pictures/optimized/full/11-events-colored-53-of-71.webp",
                     "format": "photo-card",
-                    "tag": "events"
+                    "tag": "events",
+                    "thumbUrl": "Pictures/optimized/thumbs/11-events-colored-53-of-71.webp",
+                    "width": 680,
+                    "height": 510
                 },
                 {
                     "title": "Drill",
                     "subtitle": "IDRN Training",
-                    "imageUrl": "Pictures/images/Events/Colored (58 of 75).jpg",
+                    "imageUrl": "Pictures/optimized/full/12-events-colored-58-of-75.webp",
                     "format": "photo-card",
-                    "tag": "events"
+                    "tag": "events",
+                    "thumbUrl": "Pictures/optimized/thumbs/12-events-colored-58-of-75.webp",
+                    "width": 680,
+                    "height": 383
                 },
                 {
                     "title": "Waving Banners",
                     "subtitle": "Jesus Reigns",
-                    "imageUrl": "Pictures/images/Events/Colored (59 of 71).jpg",
+                    "imageUrl": "Pictures/optimized/full/13-events-colored-59-of-71.webp",
                     "format": "photo-card",
-                    "tag": "events"
+                    "tag": "events",
+                    "thumbUrl": "Pictures/optimized/thumbs/13-events-colored-59-of-71.webp",
+                    "width": 680,
+                    "height": 383
                 },
                 {
                     "title": "Marching Flags",
                     "subtitle": "Event Highlights",
-                    "imageUrl": "Pictures/images/Events/Colored (60 of 71).jpg",
+                    "imageUrl": "Pictures/optimized/full/14-events-colored-60-of-71.webp",
                     "format": "photo-card",
-                    "tag": "events"
+                    "tag": "events",
+                    "thumbUrl": "Pictures/optimized/thumbs/14-events-colored-60-of-71.webp",
+                    "width": 680,
+                    "height": 907
                 },
                 {
                     "title": "Participants",
                     "subtitle": "Jesus Reigns",
-                    "imageUrl": "Pictures/images/Events/Colored (64 of 71).jpg",
+                    "imageUrl": "Pictures/optimized/full/15-events-colored-64-of-71.webp",
                     "format": "photo-card",
-                    "tag": "events"
+                    "tag": "events",
+                    "thumbUrl": "Pictures/optimized/thumbs/15-events-colored-64-of-71.webp",
+                    "width": 680,
+                    "height": 510
                 },
                 {
                     "title": "Smiles",
                     "subtitle": "Candid",
-                    "imageUrl": "Pictures/images/Events/Colored (67 of 75).jpg",
+                    "imageUrl": "Pictures/optimized/full/16-events-colored-67-of-75.webp",
                     "format": "photo-card",
-                    "tag": "events"
+                    "tag": "events",
+                    "thumbUrl": "Pictures/optimized/thumbs/16-events-colored-67-of-75.webp",
+                    "width": 680,
+                    "height": 383
                 },
                 {
                     "title": "Arena Gathering",
                     "subtitle": "Jesus Reigns",
-                    "imageUrl": "Pictures/images/Events/Colored (68 of 71).jpg",
+                    "imageUrl": "Pictures/optimized/full/17-events-colored-68-of-71.webp",
                     "format": "photo-card",
-                    "tag": "events"
+                    "tag": "events",
+                    "thumbUrl": "Pictures/optimized/thumbs/17-events-colored-68-of-71.webp",
+                    "width": 680,
+                    "height": 383
                 },
                 {
                     "title": "Assembly",
                     "subtitle": "Limay High School",
-                    "imageUrl": "Pictures/images/Events/Colored (69 of 75).jpg",
+                    "imageUrl": "Pictures/optimized/full/18-events-colored-69-of-75.webp",
                     "format": "photo-card",
-                    "tag": "events"
+                    "tag": "events",
+                    "thumbUrl": "Pictures/optimized/thumbs/18-events-colored-69-of-75.webp",
+                    "width": 680,
+                    "height": 383
                 },
                 {
-                    "title": "Cover",
-                    "subtitle": "Drill Simulation",
-                    "imageUrl": "Pictures/images/Events/Colored (72 of 75).jpg",
+                    "title": "Drill Formation",
+                    "subtitle": "Emergency Simulation",
+                    "imageUrl": "Pictures/optimized/full/19-events-colored-72-of-75.webp",
                     "format": "photo-card",
-                    "tag": "events"
+                    "tag": "events",
+                    "thumbUrl": "Pictures/optimized/thumbs/19-events-colored-72-of-75.webp",
+                    "width": 680,
+                    "height": 383
                 },
                 {
                     "title": "Church Group Photo",
                     "subtitle": "Group Photo",
-                    "imageUrl": "Pictures/images/Events/Colored (87 of 114).jpg",
+                    "imageUrl": "Pictures/optimized/full/20-events-colored-87-of-114.webp",
                     "format": "photo-card",
-                    "tag": "events"
+                    "tag": "events",
+                    "thumbUrl": "Pictures/optimized/thumbs/20-events-colored-87-of-114.webp",
+                    "width": 680,
+                    "height": 383
                 },
                 {
                     "title": "Skyscape",
                     "subtitle": "Nature",
-                    "imageUrl": "Pictures/images/Lansdcape/Colored (5 of 107).jpg",
+                    "imageUrl": "Pictures/optimized/full/21-landscapes-colored-5-of-107.webp",
                     "format": "photo-card",
-                    "tag": "landscapes"
+                    "tag": "landscapes",
+                    "thumbUrl": "Pictures/optimized/thumbs/21-landscapes-colored-5-of-107.webp",
+                    "width": 680,
+                    "height": 383
                 },
                 {
-                    "title": "Dog",
-                    "subtitle": "Scenery",
-                    "imageUrl": "Pictures/images/Lansdcape/P1070057.jpg",
+                    "title": "Quiet Companion",
+                    "subtitle": "Outdoor Portrait",
+                    "imageUrl": "Pictures/optimized/full/22-landscapes-p1070057.webp",
                     "format": "photo-card",
-                    "tag": "landscapes"
+                    "tag": "landscapes",
+                    "thumbUrl": "Pictures/optimized/thumbs/22-landscapes-p1070057.webp",
+                    "width": 680,
+                    "height": 383
                 },
                 {
                     "title": "Worship",
                     "subtitle": "Moments",
-                    "imageUrl": "Pictures/images/Portraits/Colored (15 of 56).jpg",
+                    "imageUrl": "Pictures/optimized/full/23-portraits-colored-15-of-56.webp",
                     "format": "photo-card",
-                    "tag": "portraits"
+                    "tag": "portraits",
+                    "thumbUrl": "Pictures/optimized/thumbs/23-portraits-colored-15-of-56.webp",
+                    "width": 680,
+                    "height": 510
                 },
                 {
                     "title": "Emotion",
                     "subtitle": "Portraits",
-                    "imageUrl": "Pictures/images/Portraits/Colored (17 of 56).jpg",
+                    "imageUrl": "Pictures/optimized/full/24-portraits-colored-17-of-56.webp",
                     "format": "photo-card",
-                    "tag": "portraits"
+                    "tag": "portraits",
+                    "thumbUrl": "Pictures/optimized/thumbs/24-portraits-colored-17-of-56.webp",
+                    "width": 680,
+                    "height": 383
                 },
                 {
                     "title": "Cheesy Fries",
                     "subtitle": "Snacks",
-                    "imageUrl": "Pictures/images/Foods/cheesy fries.png",
+                    "imageUrl": "Pictures/optimized/full/25-foods-cheesy-fries.webp",
                     "format": "photo-card",
-                    "tag": "foods"
+                    "tag": "foods",
+                    "thumbUrl": "Pictures/optimized/thumbs/25-foods-cheesy-fries.webp",
+                    "width": 680,
+                    "height": 383
                 },
                 {
                     "title": "Chicken Poppers",
                     "subtitle": "Snacks",
-                    "imageUrl": "Pictures/images/Foods/chicken poppers snacks.png",
+                    "imageUrl": "Pictures/optimized/full/26-foods-chicken-poppers-snacks.webp",
                     "format": "photo-card",
-                    "tag": "foods"
+                    "tag": "foods",
+                    "thumbUrl": "Pictures/optimized/thumbs/26-foods-chicken-poppers-snacks.webp",
+                    "width": 680,
+                    "height": 383
                 },
                 {
                     "title": "Chicken Wings",
                     "subtitle": "Meals",
-                    "imageUrl": "Pictures/images/Foods/chicken wings.png",
+                    "imageUrl": "Pictures/optimized/full/27-foods-chicken-wings.webp",
                     "format": "photo-card",
-                    "tag": "foods"
+                    "tag": "foods",
+                    "thumbUrl": "Pictures/optimized/thumbs/27-foods-chicken-wings.webp",
+                    "width": 680,
+                    "height": 383
                 },
                 {
                     "title": "Nachos",
                     "subtitle": "Snacks",
-                    "imageUrl": "Pictures/images/Foods/nachos.png",
+                    "imageUrl": "Pictures/optimized/full/28-foods-nachos.webp",
                     "format": "photo-card",
-                    "tag": "foods"
+                    "tag": "foods",
+                    "thumbUrl": "Pictures/optimized/thumbs/28-foods-nachos.webp",
+                    "width": 680,
+                    "height": 383
                 },
                 {
                     "title": "Spanish Latte",
                     "subtitle": "Beverage",
-                    "imageUrl": "Pictures/images/Foods/spanishlatte.png",
+                    "imageUrl": "Pictures/optimized/full/29-foods-spanishlatte.webp",
                     "format": "photo-card",
-                    "tag": "foods"
+                    "tag": "foods",
+                    "thumbUrl": "Pictures/optimized/thumbs/29-foods-spanishlatte.webp",
+                    "width": 680,
+                    "height": 907
                 },
                 {
                     "title": "Iced Mocha",
                     "subtitle": "Beverage",
-                    "imageUrl": "Pictures/images/Foods/iced mocha.png",
+                    "imageUrl": "Pictures/optimized/full/30-foods-iced-mocha.webp",
                     "format": "photo-card",
-                    "tag": "foods"
+                    "tag": "foods",
+                    "thumbUrl": "Pictures/optimized/thumbs/30-foods-iced-mocha.webp",
+                    "width": 680,
+                    "height": 907
                 },
                 {
                     "title": "Strawberry Milkshake",
                     "subtitle": "Beverage",
-                    "imageUrl": "Pictures/images/Foods/strawberry milkshake.png",
+                    "imageUrl": "Pictures/optimized/full/31-foods-strawberry-milkshake.webp",
                     "format": "photo-card",
-                    "tag": "foods"
+                    "tag": "foods",
+                    "thumbUrl": "Pictures/optimized/thumbs/31-foods-strawberry-milkshake.webp",
+                    "width": 680,
+                    "height": 907
                 },
                 {
                     "title": "Ube Cloud",
                     "subtitle": "Beverage",
-                    "imageUrl": "Pictures/images/Foods/ubecloud.png",
+                    "imageUrl": "Pictures/optimized/full/32-foods-ubecloud.webp",
                     "format": "photo-card",
-                    "tag": "foods"
+                    "tag": "foods",
+                    "thumbUrl": "Pictures/optimized/thumbs/32-foods-ubecloud.webp",
+                    "width": 680,
+                    "height": 907
                 },
                 {
                     "title": "Oreo",
                     "subtitle": "Dessert",
-                    "imageUrl": "Pictures/images/Foods/oREO (1).png",
+                    "imageUrl": "Pictures/optimized/full/33-foods-oreo-1.webp",
                     "format": "photo-card",
-                    "tag": "foods"
+                    "tag": "foods",
+                    "thumbUrl": "Pictures/optimized/thumbs/33-foods-oreo-1.webp",
+                    "width": 680,
+                    "height": 383
                 },
                 {
                     "title": "Biscoff",
                     "subtitle": "Dessert",
-                    "imageUrl": "Pictures/images/Foods/biscoff (1).png",
+                    "imageUrl": "Pictures/optimized/full/34-foods-biscoff-1.webp",
                     "format": "photo-card",
-                    "tag": "foods"
+                    "tag": "foods",
+                    "thumbUrl": "Pictures/optimized/thumbs/34-foods-biscoff-1.webp",
+                    "width": 680,
+                    "height": 383
                 },
                 {
                     "title": "Food Set",
                     "subtitle": "Meals",
-                    "imageUrl": "Pictures/images/Foods/SET.png",
+                    "imageUrl": "Pictures/optimized/full/35-foods-set.webp",
                     "format": "photo-card",
-                    "tag": "foods"
+                    "tag": "foods",
+                    "thumbUrl": "Pictures/optimized/thumbs/35-foods-set.webp",
+                    "width": 680,
+                    "height": 510
                 },
                 {
                     "title": "Science Fair",
                     "subtitle": "Event Poster Design",
-                    "imageUrl": "Pictures/images/Layouts/7.png",
+                    "imageUrl": "Pictures/optimized/full/36-layouts-7.webp",
                     "format": "photo-card",
-                    "tag": "layouts"
+                    "tag": "layouts",
+                    "thumbUrl": "Pictures/optimized/thumbs/36-layouts-7.webp",
+                    "width": 680,
+                    "height": 545
                 },
                 {
-                    "title": "Slogan",
-                    "subtitle": "Title card",
-                    "imageUrl": "Pictures/images/Layouts/10.png",
+                    "title": "Campaign Title Card",
+                    "subtitle": "Typography Graphic",
+                    "imageUrl": "Pictures/optimized/full/37-layouts-10.webp",
                     "format": "photo-card",
-                    "tag": "layouts"
+                    "tag": "layouts",
+                    "thumbUrl": "Pictures/optimized/thumbs/37-layouts-10.webp",
+                    "width": 680,
+                    "height": 383
                 },
                 {
                     "title": "Dalubhasa",
                     "subtitle": "Film Poster",
-                    "imageUrl": "Pictures/images/Layouts/DALUBHASA.png",
+                    "imageUrl": "Pictures/optimized/full/38-layouts-dalubhasa.webp",
                     "format": "photo-card",
-                    "tag": "layouts"
+                    "tag": "layouts",
+                    "thumbUrl": "Pictures/optimized/thumbs/38-layouts-dalubhasa.webp",
+                    "width": 680,
+                    "height": 962
                 },
                 {
-                    "title": "Message",
-                    "subtitle": "Event Graphic",
-                    "imageUrl": "Pictures/images/Layouts/Empty until full.png",
+                    "title": "Event Visual",
+                    "subtitle": "Poster Graphic",
+                    "imageUrl": "Pictures/optimized/full/39-layouts-empty-until-full.webp",
                     "format": "photo-card",
-                    "tag": "layouts"
+                    "tag": "layouts",
+                    "thumbUrl": "Pictures/optimized/thumbs/39-layouts-empty-until-full.webp",
+                    "width": 680,
+                    "height": 340
                 },
                 {
                     "title": "Palarong Pambansa",
                     "subtitle": "Player Graphic",
-                    "imageUrl": "Pictures/images/Layouts/khards.jpg",
+                    "imageUrl": "Pictures/optimized/full/40-layouts-khards.webp",
                     "format": "photo-card",
-                    "tag": "layouts"
+                    "tag": "layouts",
+                    "thumbUrl": "Pictures/optimized/thumbs/40-layouts-khards.webp",
+                    "width": 680,
+                    "height": 850
                 },
                 {
                     "title": "Pahinga",
                     "subtitle": "Thumbnail Design",
-                    "imageUrl": "Pictures/images/Layouts/PahingaThumb.png",
+                    "imageUrl": "Pictures/optimized/full/41-layouts-pahingathumb.webp",
                     "format": "photo-card",
-                    "tag": "layouts"
+                    "tag": "layouts",
+                    "thumbUrl": "Pictures/optimized/thumbs/41-layouts-pahingathumb.webp",
+                    "width": 680,
+                    "height": 383
                 },
                 {
                     "title": "Shift",
                     "subtitle": "Film Poster",
-                    "imageUrl": "Pictures/images/Layouts/shift.jpg",
+                    "imageUrl": "Pictures/optimized/full/42-layouts-shift.webp",
                     "format": "photo-card",
-                    "tag": "layouts"
+                    "tag": "layouts",
+                    "thumbUrl": "Pictures/optimized/thumbs/42-layouts-shift.webp",
+                    "width": 680,
+                    "height": 1020
                 },
                 {
                     "title": "The Finish Line",
                     "subtitle": "Cycling Event",
-                    "imageUrl": "Pictures/images/Sports/Finish.jpg",
+                    "imageUrl": "Pictures/optimized/full/43-sports-finish.webp",
                     "format": "photo-card",
-                    "tag": "sports"
+                    "tag": "sports",
+                    "thumbUrl": "Pictures/optimized/thumbs/43-sports-finish.webp",
+                    "width": 676,
+                    "height": 1020
                 },
                 {
                     "title": "Podium Celebration",
                     "subtitle": "Cycling Event",
-                    "imageUrl": "Pictures/images/Sports/Podium.JPG",
+                    "imageUrl": "Pictures/optimized/full/44-sports-podium.webp",
                     "format": "photo-card",
-                    "tag": "sports"
+                    "tag": "sports",
+                    "thumbUrl": "Pictures/optimized/thumbs/44-sports-podium.webp",
+                    "width": 680,
+                    "height": 510
                 },
                 {
                     "title": "Resting Power",
                     "subtitle": "Cycling Event",
-                    "imageUrl": "Pictures/images/Sports/Power.JPG",
+                    "imageUrl": "Pictures/optimized/full/45-sports-power.webp",
                     "format": "photo-card",
-                    "tag": "sports"
+                    "tag": "sports",
+                    "thumbUrl": "Pictures/optimized/thumbs/45-sports-power.webp",
+                    "width": 680,
+                    "height": 680
                 },
                 {
                     "title": "Tour of Luzon",
                     "subtitle": "Cycling Event",
-                    "imageUrl": "Pictures/images/Sports/TOL.JPG",
+                    "imageUrl": "Pictures/optimized/full/46-sports-tol.webp",
                     "format": "photo-card",
-                    "tag": "sports"
+                    "tag": "sports",
+                    "thumbUrl": "Pictures/optimized/thumbs/46-sports-tol.webp",
+                    "width": 680,
+                    "height": 680
                 },
                 {
                     "title": "The Winner",
                     "subtitle": "Cycling Event",
-                    "imageUrl": "Pictures/images/Sports/Winner.jpg",
+                    "imageUrl": "Pictures/optimized/full/47-sports-winner.webp",
                     "format": "photo-card",
-                    "tag": "sports"
+                    "tag": "sports",
+                    "thumbUrl": "Pictures/optimized/thumbs/47-sports-winner.webp",
+                    "width": 676,
+                    "height": 1020
                 },
                 {
                     "title": "Sunset Dine",
                     "subtitle": "Cafe View",
-                    "imageUrl": "Pictures/images/Foods/OTW1_1.png",
+                    "imageUrl": "Pictures/optimized/full/48-foods-otw1-1.webp",
                     "format": "photo-card",
-                    "tag": "foods"
+                    "tag": "foods",
+                    "thumbUrl": "Pictures/optimized/thumbs/48-foods-otw1-1.webp",
+                    "width": 680,
+                    "height": 510
                 },
                 {
                     "title": "Assorted Frappes",
                     "subtitle": "Cafe Drinks",
-                    "imageUrl": "Pictures/images/Foods/Drink.JPG",
+                    "imageUrl": "Pictures/optimized/full/49-foods-drink.webp",
                     "format": "photo-card",
-                    "tag": "foods"
+                    "tag": "foods",
+                    "thumbUrl": "Pictures/optimized/thumbs/49-foods-drink.webp",
+                    "width": 680,
+                    "height": 907
                 },
                 {
                     "title": "Iced Coffee",
                     "subtitle": "Cafe Drinks",
-                    "imageUrl": "Pictures/images/Foods/Coffee.JPG",
+                    "imageUrl": "Pictures/optimized/full/50-foods-coffee.webp",
                     "format": "photo-card",
-                    "tag": "foods"
+                    "tag": "foods",
+                    "thumbUrl": "Pictures/optimized/thumbs/50-foods-coffee.webp",
+                    "width": 680,
+                    "height": 907
                 },
                 {
                     "title": "Pasta & Beverage",
                     "subtitle": "Cafe Meals",
-                    "imageUrl": "Pictures/images/Foods/Spaghetti.JPG",
+                    "imageUrl": "Pictures/optimized/full/51-foods-spaghetti.webp",
                     "format": "photo-card",
-                    "tag": "foods"
+                    "tag": "foods",
+                    "thumbUrl": "Pictures/optimized/thumbs/51-foods-spaghetti.webp",
+                    "width": 680,
+                    "height": 510
                 }
             ]
+        }
+    ],
+    "featured": [
+        {
+            "title": "Pahinga | Music Video",
+            "subtitle": "Cinematic Storytelling • Narrative MV",
+            "role": "Director • Writer • Editor",
+            "badge": "Featured Film",
+            "youtubeId": "02Q1UoHWoco",
+            "format": "landscape"
+        },
+        {
+            "title": "Bataan Nature Vlog",
+            "subtitle": "Nature Documentary • Scenery & Pacing",
+            "role": "Filmmaker • Editor",
+            "badge": "1st Placer — DepEd Bataan",
+            "youtubeId": "7nSmvJHJVv4",
+            "format": "landscape"
+        },
+        {
+            "title": "Global Migration",
+            "subtitle": "Documentary • Visual Storytelling",
+            "youtubeId": "zQ76rB5jMwc",
+            "format": "landscape",
+            "role": "Director • Videographer • Video Editor • Colorist",
+            "badge": "Documentary"
+        },
+        {
+            "title": "Siyensikula",
+            "subtitle": "Visual Effects • Science Explainer",
+            "role": "VFX • Video Editor",
+            "badge": "2nd Placer",
+            "youtubeId": "XjlKXibZspg",
+            "format": "landscape"
         }
     ]
 }
