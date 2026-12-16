@@ -16,7 +16,8 @@
             "email": "azycreates@gmail.com",
             "resumeImg": "Pictures/optimized/resume.webp",
             "resumePdf": "Dhasy Villanueva.pdf",
-            "linkedin": "https://www.linkedin.com/in/dhasydony-villanueva-916739326"
+            "linkedin": "https://www.linkedin.com/in/dhasydony-villanueva-916739326",
+            "github": "https://github.com/AzyCreates"
         }
     },
     "categories": [
@@ -717,5 +718,258 @@
             "youtubeId": "XjlKXibZspg",
             "format": "landscape"
         }
-    ]
+    ],
+    "dev": {
+        "badge": "BS InfoTech • UI & Web Developer",
+        "headlinePrefix": "Building",
+        "headlineAccent": "Systems.",
+        "bio": "Hi, I'm Dhasydony \"Azy\" Villanueva — a BS Information Technology developer crafting responsive web apps, clean user interfaces, practical automation scripts, and reliable network & live broadcast setups.",
+        "cardTag": "AZYCREATES // #001",
+        "cardRole": "UI Designer • Web Developer • IT Ops",
+        "cardStatLeft": "STACK: UI / WEB / IT",
+        "cardStatRight": "BS INFOTECH",
+        "terminalCommand": "cat stack.config.json",
+        "stack": [
+            {
+                "name": "HTML5 & Semantic UI",
+                "category": "Frontend"
+            },
+            {
+                "name": "Modern CSS & Responsive UI",
+                "category": "Design"
+            },
+            {
+                "name": "JavaScript (ES6+)",
+                "category": "Frontend"
+            },
+            {
+                "name": "Java (IT Specialist)",
+                "category": "Certified"
+            },
+            {
+                "name": "Python & Scripting",
+                "category": "Automation"
+            },
+            {
+                "name": "AI-Assisted Development",
+                "category": "Workflow"
+            },
+            {
+                "name": "MS Word Automation",
+                "category": "Automation"
+            },
+            {
+                "name": "OBS Studio & Audio/Display",
+                "category": "Broadcast"
+            },
+            {
+                "name": "Router & WiFi Ops",
+                "category": "Networking"
+            },
+            {
+                "name": "Git, GitHub & Netlify",
+                "category": "Deployment"
+            }
+        ],
+        "projects": [
+            {
+                "title": "TrabaHero",
+                "subtitle": "School Project • Local Job Marketplace",
+                "role": "UI Designer • Developer",
+                "badge": "School Project",
+                "description": "A school project web platform designed to connect local job seekers with employers—featuring fast job & location search, employer job posting, and an intuitive application flow.",
+                "tech": [
+                    "UI Design",
+                    "HTML5",
+                    "CSS3",
+                    "JavaScript",
+                    "Netlify"
+                ],
+                "liveUrl": "https://trabaho.netlify.app/",
+                "thumbUrl": "Pictures/optimized/dev/trabahero.webp?v=2",
+                "thumbPosition": "left top"
+            },
+            {
+                "title": "Debut Web Invitation",
+                "subtitle": "Interactive Fairytale 18th Birthday Invite",
+                "role": "UI Designer • Developer • AI-Assisted",
+                "badge": "AI-Assisted Build",
+                "description": "An interactive 18th birthday digital invitation web experience built with AI-assisted workflows—opening with an animated gold wax-sealed envelope, custom fairytale typography, and smooth reveal transitions.",
+                "tech": [
+                    "UI Design",
+                    "Interactive Web",
+                    "AI-Assisted",
+                    "Netlify"
+                ],
+                "liveUrl": "https://mareyan.netlify.app/",
+                "thumbUrl": "Pictures/optimized/dev/mareyan.webp?v=2"
+            },
+            {
+                "title": "BS InfoTech NW1D Portal",
+                "subtitle": "BPSU Section Hub & Live Class Tracker",
+                "role": "UI Designer • Developer",
+                "badge": "Class Portal",
+                "description": "Dedicated student portal for BS InfoTech NW-1D featuring a live 'Currently Happening Class' indicator, searchable professors & subjects directory, class schedule tabs, and announcements.",
+                "tech": [
+                    "UI Design",
+                    "Web Portal",
+                    "Live Schedule",
+                    "Netlify"
+                ],
+                "liveUrl": "https://nw1dsite.netlify.app/",
+                "thumbUrl": "Pictures/optimized/dev/nw1dsite.webp?v=2"
+            },
+            {
+                "title": "School Schedule 2D",
+                "subtitle": "Live Class Schedule & Task Manager",
+                "role": "UI Designer • Developer",
+                "badge": "Web App",
+                "description": "Minimalist interactive schedule & task web app with day-of-week tabs, a real-time 'In Progress Now' countdown banner, highlighted active class cards, inline editing, and light/dark theme switching.",
+                "tech": [
+                    "UI Design",
+                    "JavaScript",
+                    "Live Timer",
+                    "Theme Toggle"
+                ],
+                "liveUrl": "https://schoolschedule2d.netlify.app/",
+                "thumbUrl": "Pictures/optimized/dev/schoolschedule2d.webp?v=2"
+            },
+            {
+                "title": "C-Care",
+                "subtitle": "Solar-Powered Smart Irrigation & Fertilizer System",
+                "role": "Capstone Researcher • Developer",
+                "badge": "Capstone Research",
+                "description": "44-page quantitative capstone paper presenting C-Care—a solar-powered smart irrigation and automated fertilizer distributor system engineered for sustainable agriculture and water conservation.",
+                "tech": [
+                    "Capstone Research",
+                    "Smart Irrigation",
+                    "Automation",
+                    "IoT / Systems"
+                ],
+                "liveUrl": "https://www.scribd.com/document/975420223/SIPTA-C-CARE-1",
+                "liveLabel": "Read Capstone",
+                "thumbUrl": "Pictures/optimized/dev/sipta-ccare.webp?v=2"
+            }
+        ],
+        "toolsAndOps": [
+            {
+                "icon": "file-image",
+                "tag": "Office Automation",
+                "title": "MS Word ID Photo Automation",
+                "description": "Created automated Microsoft Word layout workflows for instant 1x1, 2x2, and Passport ID photo sheets—eliminating repetitive manual resizing and alignment for print-ready output."
+            },
+            {
+                "icon": "terminal-bolt",
+                "tag": "Python Utility",
+                "title": "Python Autoclicker",
+                "description": "Built a custom Python desktop autoclicker utility featuring customizable click intervals, hotkey toggling, and lightweight background automation."
+            },
+            {
+                "icon": "wifi-router",
+                "tag": "Networking & IT",
+                "title": "Piso WiFi & Router Management",
+                "description": "Managed a Piso WiFi business end-to-end: handling captive-portal user creation, managing active users/vouchers, configuring routers & WiFi extenders, and diagnosing/fixing live router errors."
+            },
+            {
+                "icon": "sliders",
+                "tag": "Live Tech & OBS",
+                "title": "Broadcast Audio & Display Ops",
+                "description": "Managed live audio routing, multi-display switching, and OBS Studio scene pipelines for live broadcasts and events—including 4th Place at DSPC TV Broadcasting (Technical)."
+            }
+        ],
+        "services": [
+            {
+                "icon": "layout-spark",
+                "title": "UI Design & Web Apps",
+                "description": "Designing and developing clean, mobile-friendly websites, portals, and interactive web tools like TrabaHero and School Schedule 2D."
+            },
+            {
+                "icon": "cpu-cog",
+                "title": "Workflow Automation",
+                "description": "Building practical productivity automations—from MS Word 1x1/2x2/Passport photo generators to custom web utilities and WebP asset pipelines."
+            },
+            {
+                "icon": "network-node",
+                "title": "Networking & Troubleshooting",
+                "description": "Hands-on router and extender setup, Piso WiFi user administration, connectivity diagnostics, and resolving real-world hardware/network errors."
+            },
+            {
+                "icon": "broadcast-screen",
+                "title": "OBS & Broadcast Systems",
+                "description": "Managing multi-display outputs, live audio feeds, OBS Studio layouts, and real-time technical direction for school and community events."
+            }
+        ],
+        "timeline": [
+            {
+                "date": "Hands-On IT & Networking",
+                "title": "Router, WiFi & Hardware Troubleshooting",
+                "body": "Operated and maintained a Piso WiFi setup—managing user accounts, configuring routers and WiFi extenders, and diagnosing live router errors to keep connections reliable."
+            },
+            {
+                "date": "Broadcast & Technical Direction",
+                "title": "Audio, Display & OBS Operations",
+                "body": "Managed live audio, multi-screen displays, and OBS Studio production pipelines as Technical Head for The Harbinger SHS, placing 4th in DSPC TV Broadcasting (Technical), and running live event streams."
+            },
+            {
+                "date": "Automation & Capstone",
+                "title": "Python Tools, Word Automation & C-Care",
+                "body": "Built practical utilities including a Python autoclicker, MS Word automation for 1x1, 2x2, and Passport ID layouts, and completed the published C-Care solar-powered smart irrigation capstone research."
+            },
+            {
+                "date": "BS InfoTech • Present",
+                "title": "Certifications & Live Web Apps",
+                "body": "Earned 7 industry certifications (including Pearson IT Specialist in Java & IC3 GS6 Master) while shipping live web apps—headlined by TrabaHero alongside the BS InfoTech NW1D Portal, School Schedule 2D, and Debut Web Invitation."
+            }
+        ],
+        "certifications": [
+            {
+                "title": "IT Specialist - Java",
+                "issuer": "Pearson",
+                "issued": "Apr 2026",
+                "expires": "Apr 2031",
+                "highlight": true,
+                "category": "Programming"
+            },
+            {
+                "title": "IC3 Digital Literacy Certification GS6 Master (All 3 levels)",
+                "issuer": "Pearson",
+                "issued": "Oct 2026",
+                "highlight": true,
+                "category": "Digital Literacy"
+            },
+            {
+                "title": "IC3 Digital Literacy Certification GS6 Level 3",
+                "issuer": "Pearson",
+                "issued": "Oct 2026",
+                "category": "Digital Literacy"
+            },
+            {
+                "title": "IC3 Digital Literacy Certification GS6 Level 2",
+                "issuer": "Pearson",
+                "issued": "Oct 2026",
+                "category": "Digital Literacy"
+            },
+            {
+                "title": "IC3 Digital Literacy Certification GS6 Level 1",
+                "issuer": "Pearson",
+                "issued": "Oct 2025",
+                "category": "Digital Literacy"
+            },
+            {
+                "title": "Critical Career Skills - Professional Communication",
+                "issuer": "Pearson",
+                "issued": "Apr 2026",
+                "expires": "Apr 2031",
+                "category": "Career Skills"
+            },
+            {
+                "title": "Digital Financial Literacy",
+                "issuer": "TESDA",
+                "issuerFull": "Technical Education and Skills Development Authority",
+                "issued": "Mar 2026",
+                "credentialId": "BUXLBnKQbp",
+                "category": "Financial Tech"
+            }
+        ]
+    }
 }
