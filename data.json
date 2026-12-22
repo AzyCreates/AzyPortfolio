@@ -89,6 +89,14 @@
             "name": "Films / Documentary",
             "videos": [
                 {
+                    "title": "Christmas ID | MV",
+                    "subtitle": "Music Video • Christmas Station ID",
+                    "youtubeId": "Q_qcH0LbSy0",
+                    "format": "landscape",
+                    "role": "Video Editor • Colorist • Videographer",
+                    "badge": "Latest Work"
+                },
+                {
                     "title": "Global Migration",
                     "subtitle": "Documentary • Visual Storytelling",
                     "youtubeId": "zQ76rB5jMwc",
@@ -686,6 +694,14 @@
         }
     ],
     "featured": [
+        {
+            "title": "Christmas ID | Music Video",
+            "subtitle": "Music Video • Christmas Station ID & Color Grading",
+            "role": "Video Editor • Colorist • Videographer",
+            "badge": "Latest Work",
+            "youtubeId": "Q_qcH0LbSy0",
+            "format": "landscape"
+        },
         {
             "title": "Pahinga | Music Video",
             "subtitle": "Cinematic Storytelling • Narrative MV",
